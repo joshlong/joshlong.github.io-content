@@ -9,7 +9,8 @@ listed=true
 
 ## Bootiful Spring Security 
 
-It's not real until it's secure, and there's no better framework with which to secure your applications than Spring Security. Join me and we'll look at how Spring Security works, how to integrate it into your applications, and where you can scale out to secure your systems and services. 
+It's not real until it's secure, and there's no better framework with which to secure your applications than Spring Security. AI is making incredible inroads and the exploits are everywhere: security is the last place you should vibe code a solution. Join me, Spring Developer Advocate Josh Long (and author of "Secure all the Things!") and we'll look at how Spring Security works, how to integrate it into your applications, and where you can scale out to secure your systems and services.
+
 
 
 ## Bootiful Spring AI
