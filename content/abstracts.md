@@ -5,6 +5,10 @@ status=published
 listed=true
 ~~~~~~
 
+## Bootiful Kotlin, a Redux
+
+Hi, Spring and Kotlin fans! I love Kotlin. I've been using it loudly and proudly for more than a decade on the server side, helping people build their best backend systems with Spring Boot and Kotlin. Kotlin, wherever it's available, is an extraordinarily pleasant place to build. I knew that. You probably did, too. What's new - in the last half-decade or so - is that there are so many new places in which to work! Backend, build, iOS, Android, WASM, Desktop, and more: all Kotlin! In this talk, I - form Kotlin GDE and huge Kotlin fan - will look at how to build Bootiful Kotlin-based, Spring Boot–powered systems and services on the backend with Kotlin Multiplatform on the frontend. Which frontend? ALL of them! We'll build production-worthy systems and services together. 
+
 
 
 ## Bootiful Spring Security 
@@ -172,6 +176,7 @@ How would you feel if you knew that any pat of the code was at most a few minute
 
 ## Bootiful Event-Driven Architectures
 I've been committing bugs to Spring Integration since 2008! It was the first framework to which I felt compelled to contribute because it solved a huge problem: it unshackled me from the likes of webMethods, Rendezvous, MQSeries, and the like. It gave me a framework that let me design robust, messaging-centric, decoupled, and scalable systems and services. I've never looked back. Join me as we explore Spring Integration and why it should be your go-to solution for your application integration needs.
+
 
 
 ## Bootiful Kotlin
